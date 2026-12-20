@@ -8,11 +8,11 @@ section:
   template: sections/about.html
 
 # your designation
-designation: Perception Engineer
+designation: Applied Scientist 2
 # your company information
 company:
-  name: AVL
-  url: "https://www.avl-functions.com/"
+  name: Microsoft
+  url: "https://www.microsoft.com/"
 
 # your resume. this file path should be relative to you "static" directory
 # Dreprecated. Use resourceLinks instead.
@@ -20,9 +20,9 @@ company:
 
 # a summary about you
 summary: >
-          ML Engineer with 4+ years of experience specializing in Computer Vision, Natural Language Processing (NLP), and
-          autonomous driving technology, with a strong focus on perception systems, deep learning models, and real-time processing
-          pipelines. My expertise includes model optimization, data-driven decision-making, and the deployment of scalable ML solutions
+          Applied Scientist with 8+ years of experience building and deploying ML systems across LLM agents, multimodal grounding,
+          evaluation, computer vision, and autonomous driving. Experienced in building scalable evaluation frameworks, improving
+          model quality through data alignment and synthetic data, and shipping production AI with cross-product impact.
           In my free time I like to read books, go for cycling and I have recently started bouldering. 
 # your social links
 # give as many as you want. use font-awesome for the icons.

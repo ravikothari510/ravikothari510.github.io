@@ -11,22 +11,36 @@ section:
 # Your experiences
 experiences:
 - company:
-    name: AVL Software and Functions GmbH.
+    name: Microsoft
+    url: "https://www.microsoft.com/"
+    location: Noida, India
+  positions:
+  - designation: Applied Scientist 2
+    start: Feb 2026
+    responsibilities:
+    - Designed a multimodal grounding evaluation methodology and grader for Copilot's Word and PowerPoint agents, using OCR and visual description to assess grounding on charts, diagrams, and images.
+    - Productized the grounding grader as a reusable TypeScript package for production online evaluation across Word, PowerPoint, Outlook, and Copilot Notebooks; analyzed scores for 10K+ WAU, adopted by multiple teams.
+    - Aligned offline eval datasets with 83K+ real customer queries, raising alignment from 47% to 60% (Comprehension) and 50% to 64% (Word Create); automated monthly drift measurement and realignment via synthetic data generation.
+    - Architected the Agentic Software Factory (ASF), a multi-agent orchestration system coordinating personal and cross-team agents for task assignment, tracking, scrums, and notifications; delivered 200+ UI test automations.
+    - "Won 1st place at Microsoft Hackathon 2026 (AI in Action: Agent Evaluations) with the Applied Science Agent, which traces evaluation failures to root causes and verified fixes."
+
+- company:
+    name: AVL Software and Functions GmbH
     url: "https://www.avl-functions.com/"
-    location: Regensburg, Bayern
+    location: Regensburg, Germany
     # company overview
     # overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
   positions:
-  - designation: Perception Engineer
+  - designation: Expert ML Engineer (ADAS)
     start: March 2022
     # don't provide end date if you are currently working there. It will be replaced by "Present"
-    # end: Dec 2020
+    end: Jan 2026
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Knowledge Conformity of AI Models for Pedestrian Detection
-    - Algorithm developer for AVL’s Dynamic Ground Truth system
-    - Text guided image domain adaptation with Vision Foundation Models
-    - NeRF Thesis Supervisor
+    - Built a smart report generation pipeline by integrating multimodal models and a vector DB, saving 75 hours per report; implemented MLOps workflows for data selection, model tracking, and evaluation, improving automation and scalability.
+    - LoRA fine-tuned models for domain adaptation in images and generated adverse weather datasets using guided diffusion models and a text encoder, reducing the domain gap by 80%.
+    - Employed an active learning pipeline to identify and extract high-value data for labeling, reducing the required labeled data by 50% and improving model efficiency.
+    - Evaluated detection models, tested modules in simulations and with real-world data, managed A100 GPU clusters, and supervised Master's students.
 
   # - designation: Junior Software Engineer
   #   start: Nov 2017
@@ -97,13 +111,12 @@ experiences:
     location: Kalinganagar, India
     # overview: Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.
   positions:
-  - designation: Blast Furnace manager
+  - designation: Manager
     start: July 2017
     end: Aug 2019
     responsibilities:
-    - Leading a team of engineers and 8 technicians
-    - Developing a Gearbox Health monitoring system
-    - Implemented a steel rebar counter using Open CV and ROS
+    - Developed a real-time health monitoring system for a gearbox using time series forecasting with decision tree models.
+    - Deployed a POC for a computer vision-based rebar counter, reducing labor effort by 18 hours per day and enhancing worker safety.
 
 
 

@@ -10,16 +10,15 @@ section:
   # hideTitle: true
 
 degrees:
-- name: M.Sc Automotive Engineering 
+- name: M.Sc. Automotive Engineering
   icon: fa-microscope
-  timeframe: 2019-2021
+  timeframe: Oct 2019 - Jan 2022
   institution:
-    name: RWTH, Aachen
+    name: RWTH Aachen, Germany
     url: "https://www.rwth-aachen.de/go/id/a/"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 1,7
-    outOf: 4
+  customSections:
+  - name: CGPA
+    content: "9.0"
   # publications: #(optional)
   # - title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   #   url: "#"
@@ -29,14 +28,13 @@ degrees:
   #   url: "#"
 - name: B.Tech. Mechanical Engineering
   icon: fa-graduation-cap
-  timeframe: 2013-2017
+  timeframe: July 2013 - May 2017
   institution:
-    name: IIT, Kanpur
+    name: Indian Institute of Technology, Kanpur, India
     url: "https://www.iitk.ac.in/"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 1,4
-    outOf: 4
+  customSections:
+  - name: CGPA
+    content: "9.0"
   # takenCourses: #(optional)
   #   # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
   #   showGrades: true

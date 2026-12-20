@@ -21,10 +21,10 @@ section:
 
 # your publications
 publications:
-- title: Object Detection and Heading Forecasting by fusing Raw Radar Data using Cross Attention
+- title: Radar-based Object Detection and Heading Estimation using Cross Attention
   publishedIn:
-    name: ArXiv Preprint
-    date: June 2022
+    name: IEEE Intelligent Vehicles Symposium 2023, Alaska (Oral Presentation)
+    date: June 2023
     url: https://arxiv.org/pdf/2205.08406.pdf
   authors:
   - name: Ravi Kothari
@@ -43,15 +43,15 @@ publications:
 
 - title: Self-Supervised Multimodal NeRF for Autonomous Driving
   publishedIn:
-    name: Preprint 
-    date: Sept 2024
+    name: IEEE Intelligent Vehicles Symposium 2025, Romania
+    date: June 2025
     url: https://gaurav00700.github.io/ProjectPage-Selfsupervised-NVSF/
   authors:
   - name: Gaurav Sharma
     #url: https://example.com
   - name: Ravi Kothari
     #url: https://example.com
-  - name: Dr. Josef Schmid
+  - name: Josef Schmid
     #url: https://example.com
 
   paper:

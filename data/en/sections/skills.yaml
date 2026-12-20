@@ -25,19 +25,19 @@ skills:
 #   logo: /images/sections/skills/cloud.png
 #   summary: "Worked with most of the major clouds such as GCP, AWS, Azure etc."
 
-- name: Python
+- name: Programming Languages & Tools
   logo: /images/sections/skills/python.png
-  summary: "Using as the main language, familiar with major compute and data analysis libraries. Could setup multiple functional modules and  implement multi threading."
+  summary: "Python, C++, and MySQL for building ML systems, data analysis, and production workflows."
   url: "https://www.python.org/"
 
-- name: PyTorch
+- name: ML Frameworks
   logo: /images/sections/skills/pytorch.png
-  summary: "Proficient in developing and running DNN pipeline in PyTorch. Also experienced with Multi sensor dataloaders and Distributed Model Training."
+  summary: "PyTorch, SciPy, Azure ML Studio, TensorRT, LangChain, NLTK, and Hugging Face."
   url: "https://pytorch.org/"
 
-- name: Docker
+- name: MLOps
   logo: /images/sections/skills/docker.svg
-  summary: "Write most of the programs as dockerized container. Experienced with multi-stage, multi-arch build process."
+  summary: "MLflow, Docker, Kubernetes, Jenkins, Git, and DVC for data selection, model tracking, evaluation, and scalable deployment."
   url: "https://www.docker.com/"
 
 # - name: Prometheus
@@ -47,18 +47,17 @@ skills:
 
 - name: ROS
   logo: /images/sections/skills/ros.png
-  summary: "Implementing perception modlue in ROS 1, familiar with custom messages and visualizing with RViz."
+  summary: "Implementing perception modules in ROS 1, familiar with custom messages and visualizing with RViz."
   url : "https://www.ros.org/"
 
 - name: Linux
   logo: /images/sections/skills/linux.png
-  summary: "Using as the main operating system. Capable of maintaing and accessing filestorage."
+  summary: "Using as the main operating system. Capable of maintaining and accessing file storage."
 
-- name: Git
+- name: LLM Agents & Evaluation
   logo: /images/sections/skills/git.png
-  summary: "Experienced with git-based development. Mostly, use Github. Also, have experience in working with GitLab."
-  url: "https://git-scm.com/"
+  summary: "Multimodal grounding, scalable evaluation frameworks, synthetic data generation, data alignment, and multi-agent orchestration for production AI."
 
-- name: C++
+- name: ML Tasks
   logo: /images/sections/skills/c++.png
-  summary: "Know basic C/C++ programming. Used for college assignments and problem solving."
+  summary: "Grounding, classification, 2D/3D detection, segmentation, NeRF, and generative AI."
