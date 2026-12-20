@@ -20,7 +20,8 @@ jobs:
     - name: Setup Hugo
       uses: peaceiris/actions-hugo@v2.6.0
       with:
-        hugo-version: 'latest'
+        # Toha v4.8.0 requires Hugo's legacy internal templates.
+        hugo-version: '0.142.0'
         extended: true
 
     # build website
